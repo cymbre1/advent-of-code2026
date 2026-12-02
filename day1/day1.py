@@ -13,9 +13,10 @@ def three_least_common_ids(ids: list) -> list:
     return [item for item, count in Counter(ids).most_common()[:-4:-1]]
 
 
-input = "input.txt"
-with open(input, "r") as f:
-    ids = [int(line.strip()) for line in f]
+if __name__ == "__main__":
+    input = "input.txt"
+    with open(input, "r") as f:
+        ids = [int(line.strip()) for line in f]
 
-print(multiply(*three_most_common_ids(ids)))
-print(multiply(*three_least_common_ids(ids)))
+    print(multiply(*three_most_common_ids(ids)))
+    print(multiply(*three_least_common_ids(ids)))

@@ -76,12 +76,13 @@ def longest_possible_path(current: str, input: str) -> int:
     return count
 
 
-start = waypoints()[0]
-input = "input.txt"
-with open(input) as f:
-    data = f.read().strip()
+if __name__ == "__main__":
+    start = waypoints()[0]
+    input = "input.txt"
+    with open(input) as f:
+        data = f.read().strip()
 
-print(f"Total steps: {get_total_number_of_steps(start, data)}")
+    print(f"Total steps: {get_total_number_of_steps(start, data)}")
 
-start = waypoints()[0]
-print(f"Longest possible path starting from {start}: {longest_possible_path(start, data)}")
+    start = waypoints()[0]
+    print(f"Longest possible path starting from {start}: {longest_possible_path(start, data)}")
