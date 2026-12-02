@@ -13,7 +13,7 @@ def three_least_common_ids(ids: list) -> list:
     return [item for item, count in Counter(ids).most_common()[:-4:-1]]
 
 
-input = "./input/input.txt"
+input = "input.txt"
 with open(input, "r") as f:
     ids = [int(line.strip()) for line in f]
 
