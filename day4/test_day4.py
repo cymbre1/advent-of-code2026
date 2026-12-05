@@ -57,3 +57,15 @@ def test_full_length_is_required():
 def test_empty_barcode_is_rejected():
     with pytest.raises(ValueError, match="Barcode must not be empty"):
         get_num_buckets("")
+
+
+def test_lots_question_marks():
+    input = "y?????o"
+    result = get_num_buckets(input)
+    assert result == 4
+
+
+def test_tatiana():
+    input = "y???rv"
+    result = get_num_buckets(input)
+    assert result == 3
